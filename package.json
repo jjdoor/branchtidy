@@ -1,0 +1,44 @@
+{
+  "name": "branchtidy",
+  "version": "0.1.0",
+  "description": "Find and delete merged & stale git branches, safely. Dry-run by default, never touches main/master/develop/current, handles local + remote. Zero dependencies.",
+  "bin": {
+    "branchtidy": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "git",
+    "branch",
+    "branches",
+    "cleanup",
+    "prune",
+    "stale",
+    "merged",
+    "delete",
+    "tidy",
+    "cli",
+    "devtools",
+    "git-branch"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/branchtidy.git"
+  },
+  "homepage": "https://github.com/jjdoor/branchtidy#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/branchtidy/issues"
+  }
+}

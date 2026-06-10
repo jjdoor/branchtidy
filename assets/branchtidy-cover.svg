@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Menlo, 'SF Mono', 'DejaVu Sans Mono', monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1000" height="420" fill="url(#bg)"/>
+  <rect width="1000" height="420" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- faint grid -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="0" y1="150" x2="1000" y2="150"/>
+    <line x1="500" y1="160" x2="500" y2="350"/>
+  </g>
+
+  <!-- terminal dots -->
+  <g>
+    <circle cx="936" cy="34" r="6" fill="#f85149"/>
+    <circle cx="958" cy="34" r="6" fill="#d29922"/>
+    <circle cx="980" cy="34" r="6" fill="#3fb950"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="60" y="96" font-size="60" font-weight="700" letter-spacing="-1">
+    <tspan fill="#58a6ff">branch</tspan><tspan fill="#3fb950">tidy</tspan>
+  </text>
+  <text x="63" y="132" font-size="20" fill="#8b949e">delete merged &amp; stale git branches — safely, dry-run by default</text>
+
+  <!-- panel labels -->
+  <text x="60" y="180" font-size="15" fill="#6e7681">branch list  ·  cluttered</text>
+  <text x="940" y="180" font-size="15" fill="#3fb950" text-anchor="end">branchtidy  ·  tidy</text>
+
+  <!-- LEFT panel: cluttered branch list -->
+  <rect x="56" y="192" width="388" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <g font-size="14">
+    <text x="74" y="220"><tspan fill="#3fb950">*</tspan> <tspan fill="#c9d1d9">main</tspan></text>
+    <text x="74" y="248" fill="#6e7681">feature/login-v2      <tspan fill="#8b949e">merged</tspan></text>
+    <text x="74" y="276" fill="#6e7681">fix/old-typo          <tspan fill="#8b949e">merged</tspan></text>
+    <text x="74" y="304" fill="#6e7681">spike/redis-poc       <tspan fill="#d29922">210d</tspan></text>
+    <text x="74" y="332" fill="#6e7681">wip/dashboard         <tspan fill="#8b949e">merged</tspan></text>
+  </g>
+
+  <!-- arrow -->
+  <text x="462" y="290" font-size="44" fill="#58a6ff" font-weight="700">→</text>
+
+  <!-- RIGHT panel: tidy result -->
+  <rect x="512" y="192" width="432" height="170" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <g font-size="14">
+    <text x="532" y="220"><tspan fill="#3fb950">*</tspan> <tspan fill="#c9d1d9">main</tspan> <tspan fill="#6e7681">keep (protected)</tspan></text>
+    <text x="532" y="252"><tspan fill="#f85149">✗ feature/login-v2</tspan> <tspan fill="#6e7681">merged</tspan></text>
+    <text x="532" y="280"><tspan fill="#f85149">✗ fix/old-typo</tspan> <tspan fill="#6e7681">merged</tspan></text>
+    <text x="532" y="308"><tspan fill="#f85149">✗ spike/redis-poc</tspan> <tspan fill="#6e7681">stale 210d</tspan></text>
+    <text x="532" y="336"><tspan fill="#f85149">✗ wip/dashboard</tspan> <tspan fill="#6e7681">merged</tspan></text>
+  </g>
+
+  <!-- install hint -->
+  <text x="60" y="394" font-size="17" fill="#58a6ff">$ npx branchtidy <tspan fill="#6e7681">·</tspan> pip install branchtidy <tspan fill="#6e7681">·</tspan> dry-run, then --delete</text>
+</svg>
